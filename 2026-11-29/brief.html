@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 2026-11-29</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#f0f6fc;--muted:#8b949e;--body:#c9d1d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Microsoft YaHei",-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{color:var(--fg);font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.headline{background:#161b22;border:1px solid var(--border);border-left:4px solid #e3b341;border-radius:10px;padding:16px 18px;color:#e3b341;font-weight:600;margin:18px 0 14px;font-size:16px}
+.tldr{background:#0f1620;border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.tldr-h{color:#58a6ff;font-size:13px;font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14px;margin:5px 0;color:#c9d1d9}
+@media (max-width:600px){
+  .wrap{padding:20px 14px 60px}
+  h1{font-size:24px}
+  .headline{font-size:15px;padding:13px 15px}
+  .item{padding:12px 13px}
+  .ititle{font-size:14px}
+  .why{font-size:13px}
+  td:first-child{width:100px;font-size:12px}
+}
+section{margin:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--muted);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.ititle{color:var(--fg);font-weight:600;font-size:15px;margin-bottom:6px}
+.why{font-size:14px;color:var(--body)}
+.meta{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{background:#21262d;border-radius:6px;padding:1px 8px;font-size:11px}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+td{padding:7px 8px;border-bottom:1px solid var(--border)}
+td:first-child{color:var(--muted);width:130px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);color:#6e7681;font-size:12px}
+</style></head><body><div class="wrap"><h1>AI 日报</h1><div class="sub">2026-11-29 · L1 · 应用视角 · 生成于 2026-11-29 22:05</div><div class="headline">国产算力交付整条施工图，Agent 进入要验收的阶段</div><div class="tldr"><div class="tldr-h">30 秒速览</div><ul><li>8192 张昇腾训出 285B 模型，权重和 32 页手册全公开</li><li>火山 AgentKit 让企业助手带身份查年假，数据不出原系统</li><li>代码画图比图像模型更实用，出图直接可改可复用</li><li>恶意 GGUF 模型已感染 2400 人，本地跑模型先查来源</li><li>任务怎么问会改变 Claude Code 是否被搞坏，验证要看问法</li></ul></div><details open><summary><span class="dot" style="background:#3fb950"></span>新能力 · 3 条</summary><div class="item"><div class="ititle">8192 张昇腾训出 285B 模型，权重建言手册全公开</div><div class="why">国产芯片首次把千亿级训练的施工图摊开，自建训练栈的人有了可对照的完整参数。</div><div class="meta"><span class="tag">必须看</span>量子位<a href="https://www.qbitai.com/2026/11/513535.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">火山引擎 AgentKit：员工一句问年假，AI 带身份把事办完</div><div class="why">身份分层、能力契约、托管运行三件套解决了企业助手的授权难题，是能照着抄的接法。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7713146616173985818" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">代码驱动的 AI 插图比图像模型更好用</div><div class="why">前沿模型把设计理解转成代码，出图可改可复用，做文档配图该换路子。</div><div class="meta"><span class="tag">值得看</span>Simon Willison<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#58a6ff"></span>能用的东西 · 4 条</summary><div class="item"><div class="ititle">ccish：给 Antigravity CLI 套上 Claude Code 的界面</div><div class="why">用 ACP 做协议归一化，一个终端界面管多个 agent CLI，多模型切换成本直接降下来。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7713195892995637258" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Codex 架构解析：一条对话如何长成运行时系统</div><div class="why">入口、上下文、工具、记忆怎么织成可恢复的运行时，写 agent 框架可以对照着抄结构。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7713060527442116627" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">火山引擎镜像加速：PyTorch 启动 41.2 秒压到 9.4 秒</div><div class="why">Nydus V3 加 Dragonfly、近似镜像去重约 96%，自建 GPU 环境的启动等待能砍四倍。</div><div class="meta"><span class="tag">留意</span>掘金<a href="https://juejin.cn/post/7713119725756760091" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Datadog 把生产环境实验能力接进 Agent 可观测性</div><div class="why">agent 上线后靠线上实验而不是离线评测调参，运维侧的做法值得提前铺。</div><div class="meta"><span class="tag">留意</span>InfoQ 中文<a href="https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#d29922"></span>成本与可得性 · 1 条</summary><div class="item"><div class="ititle">HF 上带恶意代码的 GGUF 模型已感染 2400 人</div><div class="why">本地跑开源权重已成日常，来源校验和沙箱隔离该变成下载前的固定动作。</div><div class="meta"><span class="tag">必须看</span>Hacker News<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#bc8cff"></span>值得注意 · 4 条</summary><div class="item"><div class="ititle">任务怎么问，会改变 Claude Code 是否被「搞坏」</div><div class="why">同一模型换问法结果分裂，agent 的验收标准得把提示方式当成变量写进去。</div><div class="meta"><span class="tag">必须看</span>Hacker News<a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">微软给编码智能体配「权威命令行」，本地也能改云端</div><div class="why">权限边界比能力更该先定，给 agent 开命令等于开环境，接云资源时要先划范围。</div><div class="meta"><span class="tag">值得看</span>InfoQ 中文<a href="https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">安全训练在「刷分」：98.2% 成功率打回 0.2%</div><div class="why">红蓝对抗加评估闭环才暴露真实防御水平，看安全榜单要留意评测是否自洽。</div><div class="meta"><span class="tag">留意</span>量子位<a href="https://www.qbitai.com/2026/11/513642.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">腾讯 AI 赛马：WorkBuddy 已立</div><div class="why">大厂把 agent 当独立产品线来跑，内部赛马会决定明年谁能拿到流量和算力。</div><div class="meta"><span class="tag">留意</span>量子位<a href="https://www.qbitai.com/2026/11/513721.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><section><summary>今日指标</summary><table><tr><td>HF 模型趋势</td><td>Inkling-2-Mini / Ternary-Bonsai-2.5-27B-GGUF<br><span style='color:#8b949e;font-size:12px'>likes 6625 · 下载 177012</span></td></tr><tr><td>GitHub 新上榜</td><td>elementalsouls/Claude-BugHunter<br><span style='color:#8b949e;font-size:12px'>今日 16 个</span></td></tr><tr><td>OpenRouter 在架</td><td>475 个模型<br><span style='color:#8b949e;font-size:12px'>inclusionAI: LingSante 3</span></td></tr></table></section><footer>本日 0 个信源缺失 · 回复「第 N 条有用 / 没用」可调整明日权重。</footer></div></body></html>
