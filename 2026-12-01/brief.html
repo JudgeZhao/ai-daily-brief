@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 2026-12-01</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#f0f6fc;--muted:#8b949e;--body:#c9d1d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Microsoft YaHei",-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{color:var(--fg);font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.headline{background:#161b22;border:1px solid var(--border);border-left:4px solid #e3b341;border-radius:10px;padding:16px 18px;color:#e3b341;font-weight:600;margin:18px 0 14px;font-size:16px}
+.tldr{background:#0f1620;border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.tldr-h{color:#58a6ff;font-size:13px;font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14px;margin:5px 0;color:#c9d1d9}
+@media (max-width:600px){
+  .wrap{padding:20px 14px 60px}
+  h1{font-size:24px}
+  .headline{font-size:15px;padding:13px 15px}
+  .item{padding:12px 13px}
+  .ititle{font-size:14px}
+  .why{font-size:13px}
+  td:first-child{width:100px;font-size:12px}
+}
+section{margin:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--muted);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.ititle{color:var(--fg);font-weight:600;font-size:15px;margin-bottom:6px}
+.why{font-size:14px;color:var(--body)}
+.meta{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{background:#21262d;border-radius:6px;padding:1px 8px;font-size:11px}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+td{padding:7px 8px;border-bottom:1px solid var(--border)}
+td:first-child{color:var(--muted);width:130px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);color:#6e7681;font-size:12px}
+</style></head><body><div class="wrap"><h1>AI 日报</h1><div class="sub">2026-12-01 · L1 · 应用视角 · 生成于 2026-12-01 21:50</div><div class="headline">小模型接住视觉，瓶颈从写代码挪到审代码</div><div class="tldr"><div class="tldr-h">30 秒速览</div><ul><li>百度把 GPT-6.2 级视觉压进 0.5B，权重开源</li><li>Qoder 日跑 2000 万任务，Serverless 撑长会话</li><li>电商客服 Agent 三道闸门，拦模型编造订单号</li><li>Anthropic 格密码突破，CIRG 给出初步评估</li><li>99% 代码由 AI 写后，瓶颈从写转到审</li></ul></div><details open><summary><span class="dot" style="background:#3fb950"></span>新能力 · 3 条</summary><div class="item"><div class="ititle">百度开源 0.5B 视觉模型，塞进 GPT-6.2 级能力</div><div class="why">梗图、论文、CAD 图能重绘还能拆开改，小模型接住视觉意味着本地跑得起的多模态来了。</div><div class="meta"><span class="tag">必须看</span>量子位<a href="https://www.qbitai.com/2026/12/514133.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">阶跃 Step 5：稀疏 MoE 总参 600B，1T 以下第一</div><div class="why">主打用更少 token 出更强结果，5 块钱直出宣传片，单位产出成本比参数更该被拿来比。</div><div class="meta"><span class="tag">值得看</span>量子位<a href="https://www.qbitai.com/2026/12/514193.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">字节 Seed TTS 3.0：情绪、还原、方言一起升级</div><div class="why">火山引擎直接开放 API 并接入剪映，配音这类活的门槛从「找人」降到「调接口」。</div><div class="meta"><span class="tag">值得看</span>雷峰网<a href="https://www.leiphone.com/category/industrynews/wXT4rwYJYNfy1zrZ.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#58a6ff"></span>能用的东西 · 4 条</summary><div class="item"><div class="ititle">Qoder 云端托管智能体：日 2000 万任务的架构</div><div class="why">Agent 编排、会话状态、沙箱怎么在 Serverless 上撑住规模，长会话 P99 的解法能照着搭。</div><div class="meta"><span class="tag">必须看</span>BestBlogs<a href="https://www.bestblogs.dev/article/39c2e342e7" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">电商客服 Agent 的三层出站校验，拦住编造订单</div><div class="why">契约校验、事实比对、动作白名单，任何一道不过就降级，这套闸门比改提示词可靠得多。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7714044068670013482" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">AgentKit 实战：Skill 从「能跑」到「可信」的验证链</div><div class="why">退款审核场景从规则冲突到批量评测跑完一遍，得分 95.8 提到 99.8，验证流程可以复制。</div><div class="meta"><span class="tag">值得看</span>BestBlogs<a href="https://www.bestblogs.dev/article/b59bba2f15" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">agent 为什么忘事：记忆系统的五项必做任务</div><div class="why">给了九项检查清单来自查记忆实现，选型或自研前先对着过一遍，能少踩重复提问的坑。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7714180504904302619" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#d29922"></span>成本与可得性 · 2 条</summary><div class="item"><div class="ititle">豆包「小豆」公测一周：国内最好用的 PA 仍差口气</div><div class="why">邀请制加免费额度先占位，但好用度仍是短板，个人智能体现在入场试错成本很低。</div><div class="meta"><span class="tag">值得看</span>极客公园<a href="http://www.geekpark.net/news/374701" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">国产算力 2026：告别堆卡，换了一套算法</div><div class="why">高端卡仍靠非常规渠道走量，这个现实决定了自建推理要按供给不稳来设计，别按峰值规划。</div><div class="meta"><span class="tag">留意</span>钛媒体<a href="https://www.tmtpost.com/8223860.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#bc8cff"></span>值得注意 · 3 条</summary><div class="item"><div class="ititle">CIRG 就 Anthropic 格密码结论发初步评估</div><div class="why">密码学圈给的是审慎口径而非背书，长期数据安全要不要提前迁移，得看这份评估怎么落。</div><div class="meta"><span class="tag">必须看</span>Hacker News<a href="https://cirg.org/statements/1" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">99% 代码由 AI 写之后，Code Review 该怎么做</div><div class="why">一上午两千行改动的 PR，旧审法直接失效，团队要改的是评审粒度和准入标准。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7714193142933340198" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">DeepSeek super-agent 实测：3.99 元跑完，监督缺位</div><div class="why">让 AI 管 AI 的成本已经低到可以随手跑，但人工介入和权限控制仍是缺口，别急着放手。</div><div class="meta"><span class="tag">值得看</span>雷峰网<a href="https://www.leiphone.com/category/yanxishe/Ol8ct7RJTmFKt2bc.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><section><summary>今日指标</summary><table><tr><td>HF 模型趋势</td><td>Inkling-2-Mini / Ternary-Bonsai-2.5-27B-GGUF<br><span style='color:#8b949e;font-size:12px'>likes 6968 · 下载 241735</span></td></tr><tr><td>GitHub 新上榜</td><td>elementalsouls/Claude-BugHunter<br><span style='color:#8b949e;font-size:12px'>今日 16 个</span></td></tr><tr><td>OpenRouter 在架</td><td>468 个模型<br><span style='color:#8b949e;font-size:12px'>Google: Gemini Hydrogen</span></td></tr></table></section><footer>本日 0 个信源缺失 · 回复「第 N 条有用 / 没用」可调整明日权重。</footer></div></body></html>
