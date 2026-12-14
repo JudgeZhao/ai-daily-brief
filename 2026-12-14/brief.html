@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 2026-12-14</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#f0f6fc;--muted:#8b949e;--body:#c9d1d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Microsoft YaHei",-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{color:var(--fg);font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.headline{background:#161b22;border:1px solid var(--border);border-left:4px solid #e3b341;border-radius:10px;padding:16px 18px;color:#e3b341;font-weight:600;margin:18px 0 14px;font-size:16px}
+.tldr{background:#0f1620;border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.tldr-h{color:#58a6ff;font-size:13px;font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14px;margin:5px 0;color:#c9d1d9}
+@media (max-width:600px){
+  .wrap{padding:20px 14px 60px}
+  h1{font-size:24px}
+  .headline{font-size:15px;padding:13px 15px}
+  .item{padding:12px 13px}
+  .ititle{font-size:14px}
+  .why{font-size:13px}
+  td:first-child{width:100px;font-size:12px}
+}
+section{margin:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--muted);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.ititle{color:var(--fg);font-weight:600;font-size:15px;margin-bottom:6px}
+.why{font-size:14px;color:var(--body)}
+.meta{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{background:#21262d;border-radius:6px;padding:1px 8px;font-size:11px}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+td{padding:7px 8px;border-bottom:1px solid var(--border)}
+td:first-child{color:var(--muted);width:130px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);color:#6e7681;font-size:12px}
+</style></head><body><div class="wrap"><h1>AI 日报</h1><div class="sub">2026-12-14 · L1 · 应用视角 · 生成于 2026-12-14 21:45</div><div class="headline">开源模型正面撞旗舰，成本差价被摆上台面</div><div class="tldr"><div class="tldr-h">30 秒速览</div><ul><li>DeepSeek-V4.1-Flash 开源上线，对标 Opus 5.5</li><li>腾讯广告用 Agent 治理代码，删掉 30 万行</li><li>JetBrains 复盘：IDE 退居二线，自家 Agent 打不过</li><li>昇腾开源生态 90+ 社区、3500 万行代码共建</li><li>微软亚研：人机协作有时还不如 AI 单干</li></ul></div><details open><summary><span class="dot" style="background:#3fb950"></span>新能力 · 2 条</summary><div class="item"><div class="ititle">DeepSeek-V4.1-Flash 开源上线，声称对标 Opus 5.5</div><div class="why">全量开放还带后台自动操作电脑，国产开源第一次把「接近顶配」和「能自己动手」放在同一档。</div><div class="meta"><span class="tag">必须看</span>BestBlogs<a href="https://www.bestblogs.dev/status/2132457268218401184" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Astra 上手 48 小时：视频生成和 3D 建模是真正强项</div><div class="why">第三方实测给出的判断不是跑分，而是这两项能力已经超出预期，选型时值得单独拿出来比。</div><div class="meta"><span class="tag">值得看</span>Simon Willison<a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#58a6ff"></span>能用的东西 · 3 条</summary><div class="item"><div class="ititle">腾讯广告把代码治理做成 Agent 流程，下线约 30 万行代码</div><div class="why">定时扫描、统一评分、分级执行三段跑成常态，架构健康度是靠机制维持的，不是靠人冲刺。</div><div class="meta"><span class="tag">必须看</span>BestBlogs<a href="https://www.bestblogs.dev/article/e2f0bd7b03" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">一个人管 100 个 Agent 会话：调度 Skill 开源分享</div><div class="why">把并发会话当成调度问题而不是意志力问题，这份 Skill 直接能拿去改，省掉重复踩坑。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7718977724958326847" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">LangChain 中间件上手：用 createMiddleware 给 Agent 装插件</div><div class="why">中间件还能带状态、挂生命周期，比在循环里插日志干净得多，改造现有 Agent 的门槛很低。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7718989191179059200" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#d29922"></span>成本与可得性 · 2 条</summary><div class="item"><div class="ititle">昇腾开源生态 90+ 社区、3500 万行代码，进入原生共建</div><div class="why">从「能跑」到「有人一起改」，国产算力栈的可用性拐点通常就出现在这一步。</div><div class="meta"><span class="tag">必须看</span>InfoQ 中文<a href="https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">商汤异构混推：性价比最高能做到海外方案的 3 倍</div><div class="why">算法和硬件解耦后按场景拼组合，同一笔预算能买到的吞吐量差三倍，这是采购层面的事。</div><div class="meta"><span class="tag">值得看</span>量子位<a href="https://www.qbitai.com/2026/12/516849.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#bc8cff"></span>值得注意 · 4 条</summary><div class="item"><div class="ititle">JetBrains 复盘败局：IDE 退居二线，自研 Coding Agent 难敌 Claude Code</div><div class="why">连做 IDE 的都没守住入口，说明编码的战场已经挪到 Agent 侧，工具厂商的护城河正在重画。</div><div class="meta"><span class="tag">必须看</span>InfoQ 中文<a href="https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">微软亚洲研究院：人机协作有时还不如 AI 单干</div><div class="why">反直觉但要紧——如果协作只在增加校对成本，那现有的人机分工方式本身就该重设计。</div><div class="meta"><span class="tag">必须看</span>InfoQ 中文<a href="https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Anthropic 开始用「纯洁度」给公司、人和 AI 打分</div><div class="why">把是否遵从使命做成可打分的指标，不管叫法多别扭，它都会影响谁能拿到模型和算力。</div><div class="meta"><span class="tag">值得看</span>钛媒体<a href="https://www.tmtpost.com/8239840.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">年轻观众正在快速对 AI 生成内容失去兴趣</div><div class="why">HN 663 条讨论，受众端的耐受度可能比产能先见顶，内容型产品的红利窗口要重算。</div><div class="meta"><span class="tag">值得看</span>Hacker News<a href="https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content" target="_blank" rel="noopener">原文 ↗</a></div></div></details><section><summary>今日指标</summary><table><tr><td>HF 模型趋势</td><td>Qwen4-35B-A3B / GSQ 量化版 / GGUF 版<br><span style='color:#8b949e;font-size:12px'>likes 9352 · 下载 290818</span></td></tr><tr><td>GitHub 新上榜</td><td>mksglu/context-mode<br><span style='color:#8b949e;font-size:12px'>今日 12 个</span></td></tr><tr><td>OpenRouter 在架</td><td>469 个模型<br><span style='color:#8b949e;font-size:12px'>DeepSeek: DeepSeek V4.1</span></td></tr></table></section><footer>本日 0 个信源缺失 · 回复「第 N 条有用 / 没用」可调整明日权重。</footer></div></body></html>
