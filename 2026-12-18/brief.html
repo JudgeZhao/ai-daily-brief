@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 2026-12-18</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#f0f6fc;--muted:#8b949e;--body:#c9d1d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Microsoft YaHei",-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{color:var(--fg);font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.headline{background:#161b22;border:1px solid var(--border);border-left:4px solid #e3b341;border-radius:10px;padding:16px 18px;color:#e3b341;font-weight:600;margin:18px 0 14px;font-size:16px}
+.tldr{background:#0f1620;border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.tldr-h{color:#58a6ff;font-size:13px;font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14px;margin:5px 0;color:#c9d1d9}
+@media (max-width:600px){
+  .wrap{padding:20px 14px 60px}
+  h1{font-size:24px}
+  .headline{font-size:15px;padding:13px 15px}
+  .item{padding:12px 13px}
+  .ititle{font-size:14px}
+  .why{font-size:13px}
+  td:first-child{width:100px;font-size:12px}
+}
+section{margin:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--muted);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.ititle{color:var(--fg);font-weight:600;font-size:15px;margin-bottom:6px}
+.why{font-size:14px;color:var(--body)}
+.meta{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{background:#21262d;border-radius:6px;padding:1px 8px;font-size:11px}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+td{padding:7px 8px;border-bottom:1px solid var(--border)}
+td:first-child{color:var(--muted);width:130px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);color:#6e7681;font-size:12px}
+</style></head><body><div class="wrap"><h1>AI 日报</h1><div class="sub">2026-12-18 · L1 · 应用视角 · 生成于 2026-12-18 21:45</div><div class="headline">Agent 开始自己组织：删掉 80% 提示词，FDE 转做业务映射</div><div class="tldr"><div class="tldr-h">30 秒速览</div><ul><li>Anthropic 实验：删掉 80% 提示词，Agent 反而更强</li><li>Anthropic 开放数百条 AI 生物学猜想，最高 1 亿美元验证</li><li>阿里云周琦：Agent 上生产，FDE 转向业务映射</li><li>实测 Agent Skills 加载：上下文省 97.5%</li><li>36B 国产具身模型推理不到 7 分钱，API 免费开放</li></ul></div><details open><summary><span class="dot" style="background:#3fb950"></span>新能力 · 3 条</summary><div class="item"><div class="ititle">Anthropic 实验：删掉 80% 提示词，Agent 反而更强</div><div class="why">1000 个 Agent 30 小时自建 5 张 SQL 协作表，输出 Token 降到三分之一，提示词该做减法了。</div><div class="meta"><span class="tag">必须看</span>雷峰网<a href="https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Anthropic 开放 AI 生物学猜想，最高 1 亿美元资助验证</div><div class="why">数万条候选里精选数百条公开，再用 1 亿美元请科学家做实验验证——AI 开始提假设了。</div><div class="meta"><span class="tag">必须看</span>Hacker News<a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Mistral 5 Nano 与 Flash 发布，HN 冲到 1477 分</div><div class="why">海外社区今天热度最高的模型发布，Nano 与 Flash 两档齐发，模型选型表又多两组可选项。</div><div class="meta"><span class="tag">值得看</span>Hacker News<a href="https://mistral.ai/news/mistral-5" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#58a6ff"></span>能用的东西 · 3 条</summary><div class="item"><div class="ititle">实测 Agent Skills 加载：上下文省 97.5%，附 5 套模板</div><div class="why">10 个技能全塞 System Prompt，20 轮要烧 20.4 万 Token；三级渐进式只花 5 千，加载器可直接抄。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7720312377870745634" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">从钢厂供氧到航班调配：豆包工作、飞书晒 AI 落地案例</div><div class="why">供氧和航班排程都是硬调度场景，AI 进生产系统的样子，比客服 demo 更有说服力。</div><div class="meta"><span class="tag">值得看</span>InfoQ 中文<a href="https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">开源版 Skydive 三天 2.6 万 Star：说句话让 AI 操作电脑</div><div class="why">有人花 30 分钟逆向做出替代品并开源，桌面操作 Agent 的门槛被拉到个人可用。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7720444547285499919" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#d29922"></span>成本与可得性 · 2 条</summary><div class="item"><div class="ititle">36B 国产具身模型：推理不到 7 分钱，API 免费开放</div><div class="why">跨本体、跨任务零样本泛化还刷榜，免费 API 让具身团队不用先备算力就能试起来。</div><div class="meta"><span class="tag">必须看</span>量子位<a href="https://www.qbitai.com/2026/12/517829.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">DeepSeek 开源昇腾代码后，轮到国产模型优化国产芯片</div><div class="why">软硬协同的循环开始转起来，国产算力的成本曲线可能由模型侧改写，值得持续盯。</div><div class="meta"><span class="tag">值得看</span>量子位<a href="https://www.qbitai.com/2026/12/517805.html" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#bc8cff"></span>值得注意 · 3 条</summary><div class="item"><div class="ititle">阿里云周琦：Agent 上生产，FDE 转向业务映射</div><div class="why">把散落各部门的隐性上下文挖出来交给 Agent，从交付转向定义验收标准——这是 FDE 的新活。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7720470660509761570" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">云图知行：放弃地面采集，用 AI 生成全球地图</div><div class="why">数据获取成本降约两个数量级，十个月把抛标率从 10% 压到千分之一，海外物流客户已从谷歌地图切换。</div><div class="meta"><span class="tag">值得看</span>雷峰网<a href="https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">谷歌因疑似违反 Gemini 条款，停掉客户整个 GCP 项目</div><div class="why">一个项目被整体停用，HN 442 分热议；把身家押在单一云平台时，这条得先看清楚。</div><div class="meta"><span class="tag">值得看</span>Hacker News<a href="https://canarics.com/blog/google-suspended-our-gcp-project" target="_blank" rel="noopener">原文 ↗</a></div></div></details><section><summary>今日指标</summary><table><tr><td>HF 模型趋势</td><td>DeepSeek-V4.1-Flash-1214 / Qwen4-35B-A3B / NemoChonk-Nano-95B-A7B<br><span style='color:#8b949e;font-size:12px'>likes 3691 · 下载 90338</span></td></tr><tr><td>GitHub 新上榜</td><td>openai/plugins<br><span style='color:#8b949e;font-size:12px'>今日 11 个</span></td></tr><tr><td>OpenRouter 在架</td><td>472 个模型<br><span style='color:#8b949e;font-size:12px'>Mistral: Mistral 5 Flash</span></td></tr></table></section><footer>本日 1 个信源缺失：geekpark · 回复「第 N 条有用 / 没用」可调整明日权重。</footer></div></body></html>
