@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 日报 2026-12-19</title><style>
+:root{--bg:#0d1117;--card:#161b22;--border:#30363d;--fg:#f0f6fc;--muted:#8b949e;--body:#c9d1d9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Microsoft YaHei",-apple-system,Segoe UI,sans-serif;line-height:1.65}
+.wrap{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{color:var(--fg);font-size:30px;margin:0 0 6px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+.headline{background:#161b22;border:1px solid var(--border);border-left:4px solid #e3b341;border-radius:10px;padding:16px 18px;color:#e3b341;font-weight:600;margin:18px 0 14px;font-size:16px}
+.tldr{background:#0f1620;border:1px solid var(--border);border-radius:10px;padding:14px 18px;margin:0 0 26px}
+.tldr-h{color:#58a6ff;font-size:13px;font-weight:600;letter-spacing:.5px;margin-bottom:8px}
+.tldr ul{margin:0;padding-left:18px}
+.tldr li{font-size:14px;margin:5px 0;color:#c9d1d9}
+@media (max-width:600px){
+  .wrap{padding:20px 14px 60px}
+  h1{font-size:24px}
+  .headline{font-size:15px;padding:13px 15px}
+  .item{padding:12px 13px}
+  .ititle{font-size:14px}
+  .why{font-size:13px}
+  td:first-child{width:100px;font-size:12px}
+}
+section{margin:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"▸";color:var(--muted);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:10px 0}
+.ititle{color:var(--fg);font-weight:600;font-size:15px;margin-bottom:6px}
+.why{font-size:14px;color:var(--body)}
+.meta{font-size:12px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{background:#21262d;border-radius:6px;padding:1px 8px;font-size:11px}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+td{padding:7px 8px;border-bottom:1px solid var(--border)}
+td:first-child{color:var(--muted);width:130px}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--border);color:#6e7681;font-size:12px}
+</style></head><body><div class="wrap"><h1>AI 日报</h1><div class="sub">2026-12-19 · L1 · 应用视角 · 生成于 2026-12-19 21:50</div><div class="headline">给 AI 代码上数学证明，把 AI 塞进车间算账</div><div class="tldr"><div class="tldr-h">30 秒速览</div><ul><li>Anthropic 开源 Rattle：带形式化验证的系统编程语言</li><li>谷歌发布 Gemini Helium，主打高吞吐快模型</li><li>TCL 一年用掉 14 万亿 Token，上线超 1 万个 AI Agent</li><li>WorkBuddy Code 5.0 实测：Goal 模式自己跑到验收</li><li>谷歌个人版 Personal Agent 免费，四国可用</li></ul></div><details open><summary><span class="dot" style="background:#3fb950"></span>新能力 · 3 条</summary><div class="item"><div class="ititle">Anthropic 开源 Rattle：把形式化验证写进编程语言</div><div class="why">HN 709 分登顶，也有人翻出已验解析器的 3 个 bug——用数学给 AI 代码兜底，路才刚开始。</div><div class="meta"><span class="tag">必须看</span>钛媒体<a href="https://www.tmtpost.com/8246526.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">谷歌发布 Gemini Helium：主打高吞吐负载的快模型</div><div class="why">官方定位就是给高频、大批量任务用的快模型，跑量场景的选型表里又多了一个位置。</div><div class="meta"><span class="tag">值得看</span>Hacker News<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">OpenAI 发布 GPT-Live-1.2，支持全双工视频</div><div class="why">能同时看、听、说，实时视频交互从演示走向 API，客服、陪伴、远程协助会先被改写。</div><div class="meta"><span class="tag">值得看</span>Hacker News<a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#58a6ff"></span>能用的东西 · 3 条</summary><div class="item"><div class="ititle">WorkBuddy Code 5.0 实测：Goal 模式自己跑到验收</div><div class="why">定个目标和验收标准就自己跑测试改到过；作者实测耗时与 Token 省了近半，还能预览微信小程序。</div><div class="meta"><span class="tag">必须看</span>掘金<a href="https://juejin.cn/post/7720565597180280866" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Agent 不必一直在线：对话结束后怎样按时跑完研究</div><div class="why">从用户确认、任务准入到有限运行、失败恢复，把定时研究的交付链路拆开讲，做自动化报告的能直接抄。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7720601703237566514" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Claude、Pi、Codex 通吃：自研 Runtime 的多生态 Hook</div><div class="why">同名 Hook 的输入、退出码和效果都不一样，必须按生态适配；做多模型 Agent 平台的能少踩一轮坑。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7720607429012095014" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#d29922"></span>成本与可得性 · 2 条</summary><div class="item"><div class="ititle">谷歌个人版 Personal Agent 免费：四国可用、15 个任务并发</div><div class="why">免费档的边界作者一条条翻过：哪些能力只有美国有、哪些只是厂商自报，想先用的人心里有数。</div><div class="meta"><span class="tag">值得看</span>掘金<a href="https://juejin.cn/post/7720594378990141466" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">移动端 AI 的成本与延迟预算：什么放本地，什么该付费</div><div class="why">端侧能跑的清单和该调云的边界讲清楚，做移动 AI 产品时，这张预算表比模型榜单更实用。</div><div class="meta"><span class="tag">值得看</span>InfoQ 中文<a href="https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR" target="_blank" rel="noopener">原文 ↗</a></div></div></details><details open><summary><span class="dot" style="background:#bc8cff"></span>值得注意 · 3 条</summary><div class="item"><div class="ititle">一年 14 万亿 Token：TCL 把 AI 用进研发、制造和供应链</div><div class="why">显示研发全流程上 AI，装柜从 30 分钟压到 30 秒、生产异常 4 小时缩到 5 分钟，制造业的账更有说服力。</div><div class="meta"><span class="tag">必须看</span>钛媒体<a href="https://www.tmtpost.com/8246373.html" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">OpenAI 实测：Codex 的研究设计决策四个月涨 16 倍</div><div class="why">剔除批量工作流后，Codex 从 4 月到 11 月接手的研究设计决策涨 16 倍；人类监督怎么跟上，有了第一个刻度。</div><div class="meta"><span class="tag">值得看</span>OpenAI<a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">原文 ↗</a></div></div><div class="item"><div class="ititle">Databricks 开源 Unity Ontology，抢数据上下文层</div><div class="why">把数据语义层开放出来给 Agent 用，「上下文层」正在成为数据平台的新战场，选型时要看这一层归谁。</div><div class="meta"><span class="tag">值得看</span>Latent Space<a href="https://latent.space/p/databricks-unity-ontology" target="_blank" rel="noopener">原文 ↗</a></div></div></details><section><summary>今日指标</summary><table><tr><td>HF 模型趋势</td><td>DeepSeek-V4.1-Flash-1214 / NemoChonk-Nano-95B-A7B-Preview / Qwen4-35B-A3B<br><span style='color:#8b949e;font-size:12px'>likes 3948 · 下载 110420</span></td></tr><tr><td>GitHub 新上榜</td><td>mattpocock/skills<br><span style='color:#8b949e;font-size:12px'>今日 13 个</span></td></tr><tr><td>OpenRouter 在架</td><td>479 个模型<br><span style='color:#8b949e;font-size:12px'>Prime Intellect: INTELLE</span></td></tr></table></section><footer>本日 1 个信源缺失：geekpark · 回复「第 N 条有用 / 没用」可调整明日权重。</footer></div></body></html>
